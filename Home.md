@@ -3,9 +3,9 @@
 ## **HISAT PIPELINE**
  
 ### gff_to_gtf.sh 
-Converts gff to gtf
+Converts gff to gtf. Create a Genome folder and give the path to Genome folder that contains the genome.gff file. Then in the command specified the name of gif file that gffread will write the result in it(genome.gtf).
 
-`./gff_to_gtf.sh path/to/genome.gff path/to/output_dir `
+`./gff_to_gtf.sh path/to/genome.gff path/to/genome.gff`
 
 ###  hisat2_splice_site.sh
 Generates splice sites from gtf annotation file and store the output in **genome.ss** file. 
@@ -59,7 +59,6 @@ Returns gene counts of reads.
 
 `run_feature_counts.sh /path/to/sorted_dir  genome.gtf  /path/to/output_dir` 
  
-
 
 
 
