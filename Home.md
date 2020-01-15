@@ -18,7 +18,7 @@ Extracts exons from gtf annotation file and store the output in **genome.exon** 
 `./hisat2_exon.sh path/to/genome.gtf path/to/output_dir`
 
 ### hisat2_build_index.sh
-Builds a HISAT2 index from a set of DNA sequences.
+Builds a HISAT2 index from a set of DNA sequences. The output directory should be path to the /Genome/genome_name/.
 #### Inputs: 
 
     1.IN_SS (splice sites file)
@@ -59,6 +59,5 @@ Returns gene counts of reads.
 
 `run_feature_counts.sh /path/to/sorted_dir  genome.gtf  /path/to/output_dir` 
  
-
 
 
