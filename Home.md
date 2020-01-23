@@ -31,7 +31,7 @@ Builds a HISAT2 index from a set of DNA sequences. The output directory should b
 
     1. hisat2 indices
 
-`hisat2_build_index.sh  IN_SS   IN_EX  IN_FA   /path/to/output_dir `
+`hisat2_build_index.sh  IN_SS   IN_EX  IN_FA   /path/to/output_dir/basename `
 
 ### run_hisat2.sh
 Aligns the sample reads against the reference genome. It generates and stores"sam" files for each sample in the output directory. 
