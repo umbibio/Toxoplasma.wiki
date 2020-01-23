@@ -3,7 +3,7 @@
 ## **HISAT PIPELINE**
  
 ### gff_to_gtf.sh 
-Converts gff to gtf. Create a Genome folder and give the path to Genome folder that contains the genome.gff file. Then in the command specified the name of gif file that gffread will write the result in it(genome.gtf).
+Converts gff to gtf. Create a Genome folder and give the path to Genome folder that contains the genome.gff file. Then in the command specify the name of gtf file that gffread will write the result in it(genome.gtf).
 
 `./gff_to_gtf.sh path/to/genome.gff path/to/genome.gff`
 
